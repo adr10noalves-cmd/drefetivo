@@ -1,0 +1,22 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/api/obras/(.*)",
+      "destination": "/api/obras?id=$1"
+    },
+    {
+      "source": "/api/lancamentos/(.*)",
+      "destination": "/api/lancamentos?id=$1"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
